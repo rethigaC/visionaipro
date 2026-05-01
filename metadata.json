@@ -1,0 +1,14 @@
+{
+  "name": "VisionAI Pro",
+  "description": "An advanced AI intelligence node for real-time image analysis, 100% paper presentation distillation, and multilingual generative insights with full PWA mobile support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "100% Paper Presentation",
+    "Academic Distillation",
+    "Real-time Vision",
+    "Multilingual Voice"
+  ]
+}
